@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" class="light" data-theme="light">
+<html lang="zh-CN" class="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -190,25 +190,55 @@
           <nav class="hidden md:flex items-center gap-8">
             <a href="#home" class="wdy-nav-link text-sm font-medium">首页</a>
             <a href="#strategy" class="wdy-nav-link text-sm font-medium">策略</a>
+            <a href="#dividend" class="wdy-nav-link text-sm font-medium">回测</a>
             <a href="#tools" class="wdy-nav-link text-sm font-medium">工具</a>
-            <a href="#about" class="wdy-nav-link text-sm font-medium">关于</a>
           </nav>
         </div>
       </header>
 
-      <!-- 2. Hero 区域 -->
+      <!-- 2. Hero 区域（聚宽风格 · 深色科技） -->
       <section class="wdy-hero" id="home">
-        <div class="wdy-container text-center">
-          <div class="wdy-hero-slogan text-sm mb-4">
-            <span class="wdy-accent-dot mr-2"></span>
-            去多鱼的地方捞鱼
+        <div class="wdy-hero-bg" aria-hidden="true">
+          <div class="wdy-glow wdy-glow-1"></div>
+          <div class="wdy-glow wdy-glow-2"></div>
+          <div class="wdy-grid-lines"></div>
+          <svg class="wdy-hero-kline" viewBox="0 0 360 120" fill="none">
+            <path d="M10 90 L40 82 L52 60 L64 88 L76 52 L88 78 L100 44 L112 70 L124 34 L136 62 L148 28 L160 56 L172 40 L184 50 L196 22 L208 46 L220 30 L232 42 L244 16 L256 38 L268 24 L280 32 L292 12 L304 30 L316 20 L328 26 L340 8 L352 18" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10 90 L40 82 L52 60 L64 88 L76 52 L88 78 L100 44 L112 70 L124 34 L136 62 L148 28 L160 56 L172 40 L184 50 L196 22 L208 46 L220 30 L232 42 L244 16 L256 38 L268 24 L280 32 L292 12 L304 30 L316 20 L328 26 L340 8 L352 18" stroke="#93c5fd" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <i class="wdy-particle" style="left:6%; top:24%; animation-delay:0s;"></i>
+          <i class="wdy-particle" style="left:12%; top:68%; animation-delay:1.2s;"></i>
+          <i class="wdy-particle" style="left:22%; top:14%; animation-delay:2.1s;"></i>
+          <i class="wdy-particle" style="left:38%; top:78%; animation-delay:0.6s;"></i>
+          <i class="wdy-particle" style="left:52%; top:10%; animation-delay:1.8s;"></i>
+          <i class="wdy-particle" style="left:66%; top:82%; animation-delay:2.6s;"></i>
+          <i class="wdy-particle" style="left:82%; top:20%; animation-delay:0.9s;"></i>
+          <i class="wdy-particle" style="left:92%; top:60%; animation-delay:1.5s;"></i>
+        </div>
+
+        <div class="wdy-container wdy-hero-content">
+          <div class="flex flex-col items-center text-center">
+            <div class="wdy-hero-chip">
+              <span class="wdy-accent-dot mr-2"></span>
+              去多鱼的地方捞鱼
+            </div>
+            <h1 class="wdy-hero-title">
+              多鱼 · 数据看板
+            </h1>
+            <p class="wdy-hero-subtitle">
+              投资策略 · ETF 流向 · 指标看板 · 红利回测<br class="hidden md:block" />
+              全站数据，一站聚合
+            </p>
+            <div class="wdy-hero-cta">
+              <a href="#strategy" class="wdy-hero-btn">
+                探索看板
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#tools" class="wdy-hero-btn-ghost">
+                快速入口
+              </a>
+            </div>
           </div>
-          <h1 class="text-4xl md:text-6xl font-bold mb-5" style="color: var(--wdy-primary);">
-            多鱼 · 数据看板
-          </h1>
-          <p class="text-lg md:text-2xl" style="color: var(--wdy-muted-foreground);">
-            投资策略 · ETF 流向 · 红利回测 · 全站聚合导航
-          </p>
         </div>
       </section>
 
@@ -230,7 +260,7 @@
               </p>
               <div class="flex items-center justify-between">
                 <span class="wdy-card-link text-sm">查看策略 →</span>
-                <span class="text-xs" style="color: var(--wdy-muted-foreground);">wwww1998.github.io/rotation-monitor</span>
+                <span class="text-xs" style="color: var(--wdy-muted-foreground);">rotation-monitor</span>
               </div>
             </a>
 
@@ -248,7 +278,7 @@
               </p>
               <div class="flex items-center justify-between">
                 <span class="wdy-card-link text-sm">查看流向 →</span>
-                <span class="text-xs" style="color: var(--wdy-muted-foreground);">wwww1998.github.io/national-team-etf-flow</span>
+                <span class="text-xs" style="color: var(--wdy-muted-foreground);">national-team-etf-flow</span>
               </div>
             </a>
 
@@ -269,17 +299,17 @@
                   查看图表 →
                 </a>
                 <a href="https://wwww1998.github.io/earl-etf-dashboard/anchor_v2.html" class="wdy-sub-link inline-flex items-center gap-1">
-                  <i data-lucide="anchor" class="w-3 h-3"></i>
+                  <i data-lucide="list" class="w-3 h-3"></i>
                   锚点版 v2
                 </a>
               </div>
               <div class="pt-4 border-t" style="border-color: var(--wdy-border);">
-                <span class="text-xs" style="color: var(--wdy-muted-foreground);">wwww1998.github.io/earl-etf-dashboard</span>
+                <span class="text-xs" style="color: var(--wdy-muted-foreground);">earl-etf-dashboard · 13 指标</span>
               </div>
             </div>
 
             <!-- 卡片4：回测看板 -->
-            <div class="wdy-card p-8">
+            <div class="wdy-card p-8" id="dividend">
               <div class="flex items-start justify-between mb-4">
                 <div class="wdy-card-icon">
                   <i data-lucide="history" class="w-6 h-6"></i>
@@ -293,18 +323,28 @@
               <a href="https://wwww1998.github.io/dividend-dashboard/" class="wdy-card-link text-sm inline-flex items-center gap-1 mb-4">
                 查看回测 →
               </a>
-              <div class="flex flex-wrap gap-2 mb-4">
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard.html" class="wdy-view-tag">总回测</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly.html" class="wdy-view-tag">年度</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_1y.html" class="wdy-view-tag">年度1年</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_1y.html" class="wdy-view-tag">1年</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_3y.html" class="wdy-view-tag">3年</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_5y.html" class="wdy-view-tag">5年</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_roll.html" class="wdy-view-tag">滚动</a>
-                <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_stop12.html" class="wdy-view-tag">止损12%</a>
+              <div class="flex flex-col gap-3 mb-4">
+                <div>
+                  <div class="wdy-sub-group-label">每月定投</div>
+                  <div class="flex flex-wrap gap-2">
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard.html" class="wdy-view-tag">10年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_5y.html" class="wdy-view-tag">近5年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_3y.html" class="wdy-view-tag">近3年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_1y.html" class="wdy-view-tag">近1年</a>
+                  </div>
+                </div>
+                <div>
+                  <div class="wdy-sub-group-label">每年定投</div>
+                  <div class="flex flex-wrap gap-2">
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly.html" class="wdy-view-tag">10年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_5y.html" class="wdy-view-tag">5年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_3y.html" class="wdy-view-tag">3年</a>
+                    <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_1y.html" class="wdy-view-tag">1年</a>
+                  </div>
+                </div>
               </div>
               <div class="pt-3 border-t" style="border-color: var(--wdy-border);">
-                <span class="text-xs" style="color: var(--wdy-muted-foreground);">wwww1998.github.io/dividend-dashboard</span>
+                <span class="text-xs" style="color: var(--wdy-muted-foreground);">dividend-dashboard · 8 视图</span>
               </div>
             </div>
           </div>
@@ -315,35 +355,44 @@
       <section class="py-20" id="tools" style="background: var(--wdy-muted);">
         <div class="wdy-container">
           <h2 class="text-3xl font-semibold mb-10" style="color: var(--wdy-primary);">快速入口</h2>
-          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-10 gap-y-2">
+          <div class="wdy-tool-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-10 gap-y-2">
             <a href="https://wwww1998.github.io/rotation-monitor/" class="wdy-quick-link">科技红轮动策略</a>
             <a href="https://wwww1998.github.io/national-team-etf-flow/" class="wdy-quick-link">国家队 ETF 流向</a>
             <a href="https://wwww1998.github.io/earl-etf-dashboard/" class="wdy-quick-link">EarlETF 图看板</a>
             <a href="https://wwww1998.github.io/dividend-dashboard/" class="wdy-quick-link">红利指数回测</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard.html" class="wdy-quick-link">总回测视图</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly.html" class="wdy-quick-link">年度收益</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_3y.html" class="wdy-quick-link">3年回测</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_5y.html" class="wdy-quick-link">5年回测</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_roll.html" class="wdy-quick-link">滚动收益</a>
-            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_stop12.html" class="wdy-quick-link">止损12%策略</a>
-            <a href="https://wwww1998.github.io/earl-etf-dashboard/anchor_v2.html" class="wdy-quick-link">图看板 v2</a>
-            <a href="https://wwww1998.github.io/rotation-monitor/" class="wdy-quick-link">买卖信号</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard.html" class="wdy-quick-link">每月定投 · 10年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_5y.html" class="wdy-quick-link">每月定投 · 5年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_3y.html" class="wdy-quick-link">每月定投 · 3年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_1y.html" class="wdy-quick-link">每月定投 · 1年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly.html" class="wdy-quick-link">每年定投 · 10年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_5y.html" class="wdy-quick-link">每年定投 · 5年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_3y.html" class="wdy-quick-link">每年定投 · 3年</a>
+            <a href="https://wwww1998.github.io/dividend-dashboard/dividend_dashboard_yearly_1y.html" class="wdy-quick-link">每年定投 · 1年</a>
           </div>
         </div>
       </section>
 
       <!-- 5. 页脚 -->
-      <footer class="wdy-footer py-8" id="about">
-        <div class="wdy-container text-center">
-          <div class="flex items-center justify-center gap-2 mb-3">
-            <div class="w-6 h-6 rounded flex items-center justify-center" style="background: var(--wdy-primary);">
-              <i data-lucide="fish" class="w-3.5 h-3.5" style="color: var(--wdy-accent);"></i>
+      <footer class="wdy-footer py-10" id="about">
+        <div class="wdy-container">
+          <div class="flex flex-col items-center gap-6">
+            <div class="flex items-center gap-2">
+              <div class="w-6 h-6 rounded flex items-center justify-center" style="background: var(--wdy-primary);">
+                <i data-lucide="fish" class="w-3.5 h-3.5" style="color: var(--wdy-accent);"></i>
+              </div>
+              <span class="font-medium text-base" style="color: var(--wdy-primary);">多鱼复盘</span>
             </div>
-            <span class="font-medium" style="color: var(--wdy-primary);">多鱼复盘</span>
+            <nav class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
+              <a href="https://wwww1998.github.io/portal/" class="wdy-footer-link">返回门户</a>
+              <a href="https://wwww1998.github.io/rotation-monitor/" class="wdy-footer-link">策略监控</a>
+              <a href="https://wwww1998.github.io/national-team-etf-flow/" class="wdy-footer-link">ETF 流向</a>
+              <a href="https://wwww1998.github.io/earl-etf-dashboard/" class="wdy-footer-link">指标看板</a>
+              <a href="https://wwww1998.github.io/dividend-dashboard/" class="wdy-footer-link">回测看板</a>
+            </nav>
+            <p class="text-base" style="color: var(--wdy-muted-foreground);">
+              多鱼复盘 © 2024 · 去多鱼的地方捞鱼 · 数据仅供研究参考，不构成投资建议
+            </p>
           </div>
-          <p class="text-base" style="color: var(--wdy-muted-foreground);">
-            多鱼复盘 © 2024 · 去多鱼的地方捞鱼
-          </p>
         </div>
       </footer>
     </main>
@@ -382,16 +431,154 @@
         color: var(--wdy-primary);
       }
 
+      /* ============================================
+         聚宽风格 Hero · 浅色科技（与全页统一）
+         ============================================ */
       .wdy-hero {
-        padding: 88px 0 72px 0;
-        background: linear-gradient(180deg, var(--wdy-background) 0%, #f0f4fa 100%);
+        position: relative;
+        overflow: hidden;
+        padding: 96px 0 88px;
+        background: linear-gradient(180deg, #f8fafc 0%, #eef2f9 55%, #e8effb 100%);
+        border-bottom: 1px solid var(--wdy-border);
       }
 
-      .wdy-hero-slogan {
+      /* 背景层 */
+      .wdy-hero-bg {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+      }
+      .wdy-glow {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(70px);
+      }
+      .wdy-glow-1 {
+        width: 440px; height: 440px;
+        left: -100px; top: -140px;
+        background: rgba(59, 130, 246, 0.16);
+      }
+      .wdy-glow-2 {
+        width: 540px; height: 540px;
+        right: -160px; bottom: -200px;
+        background: rgba(96, 165, 250, 0.12);
+      }
+      .wdy-grid-lines {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+        background-size: 44px 44px;
+        mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, #000 40%, transparent 100%);
+        -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, #000 40%, transparent 100%);
+      }
+      .wdy-hero-kline {
+        position: absolute;
+        right: 8%;
+        top: 14%;
+        width: 260px;
+        height: auto;
+        opacity: 0.35;
+      }
+      .wdy-particle {
+        position: absolute;
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: #3b82f6;
+        box-shadow: 0 0 6px rgba(59, 130, 246, 0.5);
+        animation: wdy-particle-float 6s ease-in-out infinite;
+      }
+      @keyframes wdy-particle-float {
+        0%, 100% { transform: translateY(0); opacity: 0.25; }
+        50%      { transform: translateY(-14px); opacity: 0.7; }
+      }
+
+      /* 内容层 */
+      .wdy-hero-content {
+        position: relative;
+        z-index: 2;
+      }
+      .wdy-hero-chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 7px 18px;
+        border-radius: 999px;
+        border: 1px solid rgba(217, 119, 6, 0.35);
+        background: rgba(217, 119, 6, 0.08);
         color: var(--wdy-accent);
+        font-size: 14px;
         font-weight: 600;
-        font-size: 16px;
         letter-spacing: 0.05em;
+        margin-bottom: 22px;
+      }
+      .wdy-hero-title {
+        font-size: 52px;
+        line-height: 1.12;
+        font-weight: 800;
+        color: var(--wdy-primary);
+        margin-bottom: 20px;
+        letter-spacing: -0.01em;
+      }
+      .wdy-hero-subtitle {
+        font-size: 19px;
+        line-height: 1.7;
+        color: var(--wdy-muted-foreground);
+        margin-bottom: 36px;
+      }
+      .wdy-hero-cta {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      @media (min-width: 768px) {
+        .wdy-hero-cta { justify-content: center; }
+      }
+      .wdy-hero-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 28px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);
+        transition: transform 200ms ease, box-shadow 200ms ease;
+      }
+      .wdy-hero-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(37, 99, 235, 0.35);
+      }
+      .wdy-hero-btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 28px;
+        border-radius: 10px;
+        border: 1px solid var(--wdy-border);
+        color: var(--wdy-primary);
+        background: var(--wdy-card);
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        transition: all 200ms ease;
+      }
+      .wdy-hero-btn-ghost:hover {
+        border-color: var(--wdy-primary);
+        color: var(--wdy-primary);
+        background: rgba(29, 78, 216, 0.06);
+      }
+
+      @media (max-width: 767px) {
+        .wdy-hero { padding: 64px 0 56px; }
+        .wdy-hero-title { font-size: 36px; }
+        .wdy-hero-subtitle { font-size: 16px; }
+        .wdy-hero-kline { display: none; }
       }
 
       .wdy-card {
@@ -450,6 +637,14 @@
         color: var(--wdy-primary);
       }
 
+      .wdy-sub-group-label {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--wdy-muted-foreground);
+        margin-bottom: 6px;
+        letter-spacing: 0.04em;
+      }
+
       .wdy-view-tag {
         display: inline-flex;
         align-items: center;
@@ -495,6 +690,18 @@
       .wdy-footer {
         border-top: 1px solid var(--wdy-border);
         background: var(--wdy-card);
+      }
+
+      .wdy-footer-link {
+        color: var(--wdy-muted-foreground);
+        font-size: 15px;
+        font-weight: 500;
+        transition: color 150ms ease;
+        text-decoration: none;
+      }
+
+      .wdy-footer-link:hover {
+        color: var(--wdy-primary);
       }
 
       .wdy-accent-dot {
