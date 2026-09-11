@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王多鱼数据看板 · 导航</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#1a2130; --card2:#222b3d; --txt:#e8ecf4;
+    --sub:#9aa5b8; --accent:#4f8cff; --border:#2a3550;
+    --r:#ff5d5d; --g:#3ddc84; --y:#ffc93c; --p:#b78dff; --o:#ff8a4c; --c:#4fc7ff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    background:linear-gradient(160deg,#0f1420 0%,#151c2c 55%,#1a2033 100%);
+    color:var(--txt); min-height:100vh; padding:40px 20px;
+  }
+  .wrap{max-width:1080px; margin:0 auto}
+  header{text-align:center; margin-bottom:34px}
+  .logo{font-size:42px; font-weight:800; letter-spacing:2px;
+        background:linear-gradient(90deg,#ff5d5d,#ffc93c,#4f8cff);
+        -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent}
+  .sub{color:var(--sub); margin-top:8px; font-size:14px; letter-spacing:1px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  @media(max-width:720px){ .grid{grid-template-columns:1fr} }
+  .card{
+    background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--border); border-radius:16px; padding:22px 20px;
+    color:var(--txt); position:relative; overflow:hidden;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .card:hover{border-color:var(--accent); box-shadow:0 10px 30px rgba(79,140,255,.14)}
+  .card-head{display:flex; align-items:center; gap:10px; margin-bottom:10px}
+  .tag{display:inline-block; font-size:12px; padding:3px 10px; border-radius:20px;
+       font-weight:600; letter-spacing:.5px; white-space:nowrap}
+  .tag.rotation{background:rgba(255,93,93,.16); color:var(--r)}
+  .tag.etf{background:rgba(183,141,255,.16); color:var(--p)}
+  .tag.earl{background:rgba(60,220,132,.16); color:var(--g)}
+  .tag.dividend{background:rgba(255,138,76,.16); color:var(--o)}
+  .name{font-size:20px; font-weight:700}
+  .domain{font-size:12px; color:var(--accent); margin-bottom:12px; letter-spacing:.3px}
+  .desc{color:var(--sub); font-size:13px; line-height:1.6; margin-bottom:14px}
+  .links{display:flex; flex-direction:column; gap:6px}
+  .link{
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+    text-decoration:none; color:var(--txt);
+    background:rgba(255,255,255,.03); border:1px solid var(--border);
+    border-radius:10px; padding:8px 12px; font-size:13px;
+    transition:background .15s, border-color .15s, transform .15s;
+  }
+  .link:hover{background:rgba(79,140,255,.10); border-color:var(--accent); transform:translateX(3px)}
+  .link .t{color:var(--sub)}
+  .link .arr{color:var(--accent); font-size:14px}
+  .link .path{flex:1; text-align:right; font-family:monospace; font-size:12px; color:#6b7896}
+  .link.root .path{font-weight:600; color:var(--txt)}
+  .update{color:var(--sub); font-size:12px; margin-top:32px; text-align:center}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">王多鱼 · 数据看板</div>
+      <div class="sub">投资策略 · ETF 流向 · 红利回测 · 全站聚合导航</div>
+    </header>
+
+    <div class="grid">
+      <!-- 科技红轮动 -->
+      <div class="card">
+        <div class="card-head">
+          <span class="tag rotation">主策略 · 每日监控</span>
+          <span class="name">科技红轮动策略</span>
+        </div>
+        <div class="domain">rotation.wangduoyu88.cn</div>
+        <div class="desc">创业板指 vs 中证红利低波，比值阈值轮动，每日自动更新买卖信号</div>
+        <div class="links">
+          <a class="link root" href="https://rotation.wangduoyu88.cn/" target="_blank" rel="noopener">
+            <span class="t">首页</span><span class="path">/</span><span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 国家队 ETF -->
+      <div class="card">
+        <div class="card-head">
+          <span class="tag etf">资金流向</span>
+          <span class="name">国家队 ETF 流向</span>
+        </div>
+        <div class="domain">etf.wangduoyu88.cn</div>
+        <div class="desc">ETF 份额/资金流向监测，追踪主线资金动向</div>
+        <div class="links">
+          <a class="link root" href="https://etf.wangduoyu88.cn/" target="_blank" rel="noopener">
+            <span class="t">首页</span><span class="path">/</span><span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Earl ETF -->
+      <div class="card">
+        <div class="card-head">
+          <span class="tag earl">图看板</span>
+          <span class="name">EarlETF 图看板</span>
+        </div>
+        <div class="domain">fp.wangduoyu88.cn</div>
+        <div class="desc">ETF 图表综合看板，多版本视图</div>
+        <div class="links">
+          <a class="link root" href="https://fp.wangduoyu88.cn/" target="_blank" rel="noopener">
+            <span class="t">首页</span><span class="path">/</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://fp.wangduoyu88.cn/anchor_v2.html" target="_blank" rel="noopener">
+            <span class="t">锚点版 v2</span><span class="path">anchor_v2.html</span><span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 红利 -->
+      <div class="card">
+        <div class="card-head">
+          <span class="tag dividend">回测看板</span>
+          <span class="name">红利指数回测看板</span>
+        </div>
+        <div class="domain">dividend.wangduoyu88.cn</div>
+        <div class="desc">红利指数历史回测与收益分解，多周期可视化（共 8 张视图）</div>
+        <div class="links">
+          <a class="link root" href="https://dividend.wangduoyu88.cn/dividend_dashboard.html" target="_blank" rel="noopener">
+            <span class="t">总回测</span><span class="path">dividend_dashboard.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_yearly.html" target="_blank" rel="noopener">
+            <span class="t">年度</span><span class="path">dividend_dashboard_yearly.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_yearly_1y.html" target="_blank" rel="noopener">
+            <span class="t">年度 1 年</span><span class="path">dividend_dashboard_yearly_1y.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_1y.html" target="_blank" rel="noopener">
+            <span class="t">1 年</span><span class="path">dividend_dashboard_1y.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_3y.html" target="_blank" rel="noopener">
+            <span class="t">3 年</span><span class="path">dividend_dashboard_3y.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_5y.html" target="_blank" rel="noopener">
+            <span class="t">5 年</span><span class="path">dividend_dashboard_5y.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_roll.html" target="_blank" rel="noopener">
+            <span class="t">滚动</span><span class="path">dividend_dashboard_roll.html</span><span class="arr">→</span>
+          </a>
+          <a class="link" href="https://dividend.wangduoyu88.cn/dividend_dashboard_stop12.html" target="_blank" rel="noopener">
+            <span class="t">止损 12%</span><span class="path">dividend_dashboard_stop12.html</span><span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="update">© 王多鱼数据看板 · 部署于腾讯云 EdgeOne Pages · 每个仓库一个子域名，页面全部自动上线</div>
+  </div>
+</body>
+</html>
