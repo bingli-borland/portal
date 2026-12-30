@@ -1,0 +1,12 @@
+[submodule "rotation-monitor"]
+	path = rotation-monitor
+	url = https://github.com/bingli-borland/rotation-monitor.git
+[submodule "earl-etf-dashboard"]
+	path = earl-etf-dashboard
+	url = https://github.com/bingli-borland/earl-etf-dashboard.git
+[submodule "national-team-etf-flow"]
+	path = national-team-etf-flow
+	url = https://github.com/bingli-borland/national-team-etf-flow.git
+[submodule "dividend-dashboard"]
+	path = dividend-dashboard
+	url = https://github.com/bingli-borland/dividend-dashboard.git
